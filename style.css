@@ -1,0 +1,27 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+body { background-color: #fdfaf6; color: #442c23; padding-bottom: 50px; }
+.container { max-width: 850px; margin: 0 auto; padding: 0 15px; }
+
+
+.intro { background: #5d4037; color: white; text-align: center; padding: 40px 0; margin-bottom: 30px; border-bottom: 5px solid #d4af37; }
+.main-lesson-title { text-align: center; margin-bottom: 40px; color: #5d4037; text-transform: uppercase; }
+
+
+.acc-item { background: #fff; border: 1px solid #e0d7d2; border-radius: 12px; margin-bottom: 12px; overflow: hidden; }
+summary { display: flex; align-items: center; padding: 15px 20px; cursor: pointer; list-style: none; font-weight: 600; outline: none; }
+summary::-webkit-details-marker { display: none; }
+summary:hover { background-color: #fcf9f7; }
+
+.symbol { background: #8d6e63; color: #fff; display: flex; align-items: center; justify-content: center; border-radius: 50%; margin-right: 15px; flex-shrink: 0; font-weight: bold; }
+
+
+.level-I > summary .symbol { width: 40px; height: 40px; font-size: 1.1rem; background: #5d4037; }
+.level-1 > summary .symbol { width: 32px; height: 32px; font-size: 0.9rem; background: #8d6e63; }
+.level-a > summary .symbol { width: 26px; height: 26px; font-size: 0.8rem; background: #a1887f; }
+
+.content-box { padding: 5px 10px 10px 35px; background-color: #fdfcfb; }
+.text-content { padding: 15px 20px; color: #555; font-size: 0.95rem; background: #fff; border-radius: 8px; border-left: 3px solid #d4af37; margin: 5px 0; }
+
+.quiz-final { border: 2px dashed #d4af37; background: #fffcf0; }
+.btn-start { margin-top: 10px; background: #5d4037; color: #fff; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; }
+footer { text-align: center; padding-top: 30px; color: #a1887f; font-size: 0.8rem; }
