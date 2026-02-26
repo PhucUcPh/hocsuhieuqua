@@ -1,27 +1,270 @@
-* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
-body { background-color: #fdfaf6; color: #442c23; padding-bottom: 50px; }
-.container { max-width: 850px; margin: 0 auto; padding: 0 15px; }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+body {
+  background-color: #fdfaf6;
+  color: #442c23;
+  padding-bottom: 50px;
+}
+.container {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.intro {
+  background: #5d4037;
+  color: white;
+  text-align: center;
+  padding: 40px 0;
+  margin-bottom: 30px;
+  border-bottom: 5px solid #d4af37;
+}
+.main-lesson-title {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #5d4037;
+  text-transform: uppercase;
+}
+
+.acc-item {
+  background: #fff;
+  border: 1px solid #e0d7d2;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+summary {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  cursor: pointer;
+  list-style: none;
+  font-weight: 600;
+  outline: none;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary:hover {
+  background-color: #fcf9f7;
+}
+
+.symbol {
+  background: #8d6e63;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  margin-right: 15px;
+  flex-shrink: 0;
+  font-weight: bold;
+}
+
+.level-I > summary .symbol {
+  width: 40px;
+  height: 40px;
+  font-size: 1.1rem;
+  background: #5d4037;
+}
+.level-1 > summary .symbol {
+  width: 32px;
+  height: 32px;
+  font-size: 0.9rem;
+  background: #8d6e63;
+}
+.level-a > summary .symbol {
+  width: 26px;
+  height: 26px;
+  font-size: 0.8rem;
+  background: #a1887f;
+}
+
+.content-box {
+  padding: 5px 10px 10px 35px;
+  background-color: #fdfcfb;
+}
+.text-content {
+  padding: 15px 20px;
+  color: #555;
+  font-size: 0.95rem;
+  background: #fff;
+  border-radius: 8px;
+  border-left: 3px solid #d4af37;
+  margin: 5px 0;
+}
+
+.quiz-final {
+  border: 2px dashed #d4af37;
+  background: #fffcf0;
+}
+.btn-start {
+  margin-top: 10px;
+  background: #5d4037;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+footer {
+  text-align: center;
+  padding-top: 30px;
+  color: #a1887f;
+  font-size: 0.8rem;
+}
+
+.source-section {
+  border: 1px solid #5d4037;
+}
+
+.reference-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.reference-list li {
+  padding: 8px 0;
+  border-bottom: 1px dashed #e0d7d2;
+}
+
+.reference-list li:last-child {
+  border-bottom: none;
+}
+
+.reference-list li a {
+  color: #8d6e63;
+  text-decoration: none;
+  font-weight: 500;
+  transition:
+    color 0.3s,
+    padding-left 0.3s;
+  display: inline-block;
+}
+
+.reference-list li a:hover {
+  color: #d4af37;
+  padding-left: 10px;
+  text-decoration: underline;
+}
+
+.reference-list li a::before {
+  content: "🔗 ";
+  font-size: 0.9rem;
+}
+
+body {
+  background-image: url("https://www.transparenttextures.com/patterns/parchment.png");
+  background-attachment: fixed;
+}
+
+header.intro {
+  background:
+    linear-gradient(rgba(93, 64, 55, 0.85), rgba(93, 64, 55, 0.85)),
+    url("link-anh-lich-su-cua-ban.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 80px 20px;
+}
+
+/* Khung chứa hình ở 2 bên */
+.sidebar-img {
+    position: absolute; 
+    top: 280px; /* Độ cao bắt đầu tính từ trên xuống */
+    width: 220px; /* Mình thu nhỏ độ bự xuống 220px một chút để 4 hình không bị quá dài */
+    display: flex;
+    flex-direction: column; /* Tự động xếp 4 hình dọc xuống */
+    gap: 20px; /* Khoảng cách giữa các hình thu lại còn 20px cho gọn */
+    z-index: 1; /* Nằm dưới nội dung chữ */
+}
+
+/* Trang trí cho từng tấm hình bên trong */
+.sidebar-img img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px; /* Bo góc cho mềm mại */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* Đổ bóng nhẹ */
+}
+
+/* Ép khung trái sát lề trái */
+.left-img {
+    left: 40px; 
+}
+
+/* Ép khung phải sát lề phải */
+.right-img {
+    right: 40px; 
+}
+
+/* Ẩn hình khi xem trên màn hình nhỏ (như iPad, điện thoại) để không bị nát web */
+@media (max-width: 1400px) {
+    .sidebar-img {
+        display: none;
+    }
+}
 
 
-.intro { background: #5d4037; color: white; text-align: center; padding: 40px 0; margin-bottom: 30px; border-bottom: 5px solid #d4af37; }
-.main-lesson-title { text-align: center; margin-bottom: 40px; color: #5d4037; text-transform: uppercase; }
+/* Giao diện khối trắc nghiệm */
+.mcq-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* Khoảng cách giữa các ô ABCD */
+    padding-top: 10px;
+}
 
+/* Các nút đáp án A, B, C, D */
+.mcq-option {
+    background-color: #fdfdfd;
+    border: 1px solid #d7ccc8;
+    border-radius: 6px;
+    padding: 12px 20px;
+    text-align: left;
+    font-size: 1rem;
+    color: #442c23;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: inherit;
+    line-height: 1.5;
+}
 
-.acc-item { background: #fff; border: 1px solid #e0d7d2; border-radius: 12px; margin-bottom: 12px; overflow: hidden; }
-summary { display: flex; align-items: center; padding: 15px 20px; cursor: pointer; list-style: none; font-weight: 600; outline: none; }
-summary::-webkit-details-marker { display: none; }
-summary:hover { background-color: #fcf9f7; }
+/* Hiệu ứng khi lướt chuột qua */
+.mcq-option:hover {
+    background-color: #f5f0ed;
+    border-color: #8d6e63;
+}
 
-.symbol { background: #8d6e63; color: #fff; display: flex; align-items: center; justify-content: center; border-radius: 50%; margin-right: 15px; flex-shrink: 0; font-weight: bold; }
+/* HIỆU ỨNG KHI TRẢ LỜI ĐÚNG (Màu xanh lá) */
+.mcq-option.correct-answer {
+    background-color: #d4edda !important;
+    border-color: #28a745 !important;
+    color: #155724 !important;
+    font-weight: bold;
+}
 
+/* HIỆU ỨNG KHI TRẢ LỜI SAI (Màu đỏ) */
+.mcq-option.wrong-answer {
+    background-color: #f8d7da !important;
+    border-color: #dc3545 !important;
+    color: #721c24 !important;
+    font-weight: bold;
+}
 
-.level-I > summary .symbol { width: 40px; height: 40px; font-size: 1.1rem; background: #5d4037; }
-.level-1 > summary .symbol { width: 32px; height: 32px; font-size: 0.9rem; background: #8d6e63; }
-.level-a > summary .symbol { width: 26px; height: 26px; font-size: 0.8rem; background: #a1887f; }
+/* Khóa nút không cho bấm lại sau khi đã chọn */
+.mcq-option.disabled {
+    pointer-events: none; 
+}
 
-.content-box { padding: 5px 10px 10px 35px; background-color: #fdfcfb; }
-.text-content { padding: 15px 20px; color: #555; font-size: 0.95rem; background: #fff; border-radius: 8px; border-left: 3px solid #d4af37; margin: 5px 0; }
-
-.quiz-final { border: 2px dashed #d4af37; background: #fffcf0; }
-.btn-start { margin-top: 10px; background: #5d4037; color: #fff; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; }
-footer { text-align: center; padding-top: 30px; color: #a1887f; font-size: 0.8rem; }
+/* Ẩn phần giải thích lúc đầu */
+.mcq-explanation {
+    display: none;
+    margin-top: 15px;
+    padding: 15px;
+    background-color: #fcfcfc;
+    border-left: 4px solid #d4af37;
+    border-radius: 4px;
+    color: #555;
+}
